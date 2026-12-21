@@ -1,0 +1,21 @@
+# Vivado generated files
+build/
+.Xil/
+*.jou
+*.str
+*.dcp
+*.wdb
+*.vvp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated simulation output
+mem/rtl.csv
+
+# Operating system
+.DS_Store
+Thumbs.db
